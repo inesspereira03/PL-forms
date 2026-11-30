@@ -1,19 +1,178 @@
 <!doctype html>
 <html lang="pt-PT">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Formulário · SIR</title>
-<link rel="stylesheet" href="styles.css">
-<script src="loadloc.js" defer></script>
-<script src="validation.js" defer></script>
-</head>
-<body><main>
-<header><p class="eyebrow">SIR / ATIVIDADE 03</p><h1>Os seus dados, <span>passo a passo.</span></h1><p>Preencha o formulário. Os campos com * são obrigatórios.</p><p class="notice">Exercício académico: use dados fictícios. Não são efetuados pagamentos nem enviados dados.</p></header>
-<form id="myform">
-<fieldset><legend><span>01</span> Informação pessoal</legend>
-<div class="field"><label for="title">Tratamento <small>(opcional)</small></label><select id="title" name="title" autocomplete="honorific-prefix"><option value="">Selecione</option><option>Sr.</option><option>Sra.</option><option>Dr.</option><option>Dra.</option></select></div>
-<div class="field"><label for="firstName">Nome *</label><input id="firstName" name="firstName" type="text" autocomplete="given-name" placeholder="Ex.: Joana" required aria-describedby="firstName-error"><small class="error" id="firstName-error" aria-live="polite"></small></div><div class="field"><label for="lastName">Apelido *</label><input id="lastName" name="lastName" type="text" autocomplete="family-name" placeholder="Ex.: Silva" required aria-describedby="lastName-error"><small class="error" id="lastName-error" aria-live="polite"></small></div><div class="field"><label for="email">Email *</label><input id="email" name="email" type="email" autocomplete="email" placeholder="nome@exemplo.pt" pattern="[^@\s]+@[^@\s]+\.[^@\s]+" required aria-describedby="email-error"><small class="error" id="email-error" aria-live="polite"></small></div></fieldset><fieldset><legend><span>02</span> Morada</legend><div class="field"><label for="street">Rua e número *</label><input id="street" name="street" type="text" autocomplete="street-address" placeholder="Ex.: Rua das Flores, 10" required aria-describedby="street-error"><small class="error" id="street-error" aria-live="polite"></small></div><div class="field"><label for="city">Localidade *</label><input id="city" name="city" type="text" autocomplete="address-level2" placeholder="Ex.: Viana do Castelo" required aria-describedby="city-error"><small class="error" id="city-error" aria-live="polite"></small></div><div class="field"><label for="postal">Código postal *</label><input id="postal" name="postal" type="text" autocomplete="postal-code" placeholder="4900-001" pattern="[0-9]{4}-[0-9]{3}" title="Formato: 1234-567" required aria-describedby="postal-error"><small class="error" id="postal-error" aria-live="polite"></small></div><div class="field"><label for="loc">País *</label><select id="loc" name="country" autocomplete="country" required aria-describedby="loc-error"><option value="">A carregar países…</option></select><small class="error" id="loc-error" aria-live="polite"></small><button type="button" id="retry" hidden>Voltar a carregar países</button></div>
-</fieldset><fieldset><legend><span>03</span> Dados de pagamento</legend>
-<fieldset class="card-types"><legend>Tipo de cartão *</legend><label class="choice"><input type="radio" name="cardType" id="Visa" value="Visa" required aria-describedby="cardType-error"> Visa</label><label class="choice"><input type="radio" name="cardType" id="Mastercard" value="Mastercard" required aria-describedby="cardType-error"> Mastercard</label><label class="choice"><input type="radio" name="cardType" id="SAS" value="SAS" required aria-describedby="cardType-error"> SAS</label><small class="error" id="cardType-error" aria-live="polite"></small></fieldset><div class="field"><label for="cardNumber">Número do cartão *</label><input id="cardNumber" name="cardNumber" type="text" inputmode="numeric" autocomplete="off" placeholder="13 a 19 algarismos" pattern="[0-9]{13,19}" required aria-describedby="cardNumber-error"><small class="error" id="cardNumber-error" aria-live="polite"></small></div><div class="field"><label for="expiry">Validade *</label><input id="expiry" name="expiry" type="month" autocomplete="off" required aria-describedby="expiry-error"><small class="error" id="expiry-error" aria-live="polite"></small></div></fieldset><fieldset><legend><span>04</span> Termos e condições</legend><p>Esta demonstração apenas verifica os campos no seu navegador e não guarda os dados preenchidos.</p><label class="choice"><input id="terms" name="terms" type="checkbox" required aria-describedby="terms-error"> Li e aceito os termos desta demonstração. *</label><small class="error" id="terms-error" aria-live="polite"></small></fieldset>
-<p id="status" role="status" tabindex="-1"></p><button class="submit" type="submit">Validar formulário <span aria-hidden="true">→</span></button>
-</form><footer>Inês Pereira · Sistemas de Informação em Rede · HTML / CSS / JavaScript</footer></main></body></html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>
+            Formulário · SIR
+        </title>
+        <link rel="stylesheet" href="styles.css">
+        <script src="loadloc.js" defer>
+        </script>
+        <script src="validation.js" defer>
+        </script>
+    </head>
+    <body>
+        <main>
+            <p>
+                Campos com * são obrigatórios. Use dados fictícios; os dados não são enviados.
+            </p>
+            <form id="myform">
+                <fieldset>
+                    <legend>
+                        Informação pessoal
+                    </legend>
+                    <div class="field">
+                        <label for="title">
+                            Tratamento
+                            <small>
+                                (opcional)
+                            </small>
+                        </label>
+                        <select id="title" name="title" autocomplete="honorific-prefix">
+                            <option value="">
+                                Selecione
+                            </option>
+                            <option>
+                                Sr.
+                            </option>
+                            <option>
+                                Sra.
+                            </option>
+                            <option>
+                                Dr.
+                            </option>
+                            <option>
+                                Dra.
+                            </option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <label for="firstName">
+                            Nome *
+                        </label>
+                        <input id="firstName" name="firstName" type="text" autocomplete="given-name" placeholder="Ex.: Joana" required aria-describedby="firstName-error">
+                        <small class="error" id="firstName-error" aria-live="polite">
+                        </small>
+                    </div>
+                    <div class="field">
+                        <label for="lastName">
+                            Apelido *
+                        </label>
+                        <input id="lastName" name="lastName" type="text" autocomplete="family-name" placeholder="Ex.: Silva" required aria-describedby="lastName-error">
+                        <small class="error" id="lastName-error" aria-live="polite">
+                        </small>
+                    </div>
+                    <div class="field">
+                        <label for="email">
+                            Email *
+                        </label>
+                        <input id="email" name="email" type="email" autocomplete="email" placeholder="nome@exemplo.pt" pattern="[^@\s]+@[^@\s]+\.[^@\s]+" required aria-describedby="email-error">
+                        <small class="error" id="email-error" aria-live="polite">
+                        </small>
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>
+                        Morada
+                    </legend>
+                    <div class="field">
+                        <label for="street">
+                            Rua e número *
+                        </label>
+                        <input id="street" name="street" type="text" autocomplete="street-address" placeholder="Ex.: Rua das Flores, 10" required aria-describedby="street-error">
+                        <small class="error" id="street-error" aria-live="polite">
+                        </small>
+                    </div>
+                    <div class="field">
+                        <label for="city">
+                            Localidade *
+                        </label>
+                        <input id="city" name="city" type="text" autocomplete="address-level2" placeholder="Ex.: Viana do Castelo" required aria-describedby="city-error">
+                        <small class="error" id="city-error" aria-live="polite">
+                        </small>
+                    </div>
+                    <div class="field">
+                        <label for="postal">
+                            Código postal *
+                        </label>
+                        <input id="postal" name="postal" type="text" autocomplete="postal-code" placeholder="4900-001" pattern="[0-9]{4}-[0-9]{3}" title="Formato: 1234-567" required aria-describedby="postal-error">
+                        <small class="error" id="postal-error" aria-live="polite">
+                        </small>
+                    </div>
+                    <div class="field">
+                        <label for="loc">
+                            País *
+                        </label>
+                        <select id="loc" name="country" autocomplete="country" required aria-describedby="loc-error">
+                            <option value="">
+                                A carregar países…
+                            </option>
+                        </select>
+                        <small class="error" id="loc-error" aria-live="polite">
+                        </small>
+                        <button type="button" id="retry" hidden>
+                            Voltar a carregar países
+                        </button>
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>
+                        Dados de pagamento
+                    </legend>
+                    <fieldset class="card-types">
+                        <legend>
+                            Tipo de cartão *
+                        </legend>
+                        <label class="choice">
+                            <input type="radio" name="cardType" id="Visa" value="Visa" required aria-describedby="cardType-error">
+                            Visa
+                        </label>
+                        <label class="choice">
+                            <input type="radio" name="cardType" id="Mastercard" value="Mastercard" required aria-describedby="cardType-error">
+                            Mastercard
+                        </label>
+                        <label class="choice">
+                            <input type="radio" name="cardType" id="SAS" value="SAS" required aria-describedby="cardType-error">
+                            SAS
+                        </label>
+                        <small class="error" id="cardType-error" aria-live="polite">
+                        </small>
+                    </fieldset>
+                    <div class="field">
+                        <label for="cardNumber">
+                            Número do cartão *
+                        </label>
+                        <input id="cardNumber" name="cardNumber" type="text" inputmode="numeric" autocomplete="off" placeholder="13 a 19 algarismos" pattern="[0-9]{13,19}" required aria-describedby="cardNumber-error">
+                        <small class="error" id="cardNumber-error" aria-live="polite">
+                        </small>
+                    </div>
+                    <div class="field">
+                        <label for="expiry">
+                            Validade *
+                        </label>
+                        <input id="expiry" name="expiry" type="month" autocomplete="off" required aria-describedby="expiry-error">
+                        <small class="error" id="expiry-error" aria-live="polite">
+                        </small>
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>
+                        Termos e condições
+                    </legend>
+                    <label class="choice">
+                        <input id="terms" name="terms" type="checkbox" required aria-describedby="terms-error">
+                        Aceito os termos e condições. *
+                    </label>
+                    <small class="error" id="terms-error" aria-live="polite">
+                    </small>
+                </fieldset>
+                <p id="status" role="status" tabindex="-1">
+                </p>
+                <button class="submit" type="submit">
+                    Enviar dados
+                </button>
+            </form>
+        </main>
+    </body>
+</html>

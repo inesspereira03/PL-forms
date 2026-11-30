@@ -48,7 +48,7 @@ form.addEventListener('submit', event => {
   invalid[0].focus();
  } else {
   status.className = 'success';
-  status.textContent = 'Formulário validado com sucesso. Nenhum dado foi enviado ou guardado.';
+  status.textContent = 'Formulário validado com sucesso. Os dados não foram enviados.';
   status.focus();
  }
 });
