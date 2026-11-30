@@ -24,8 +24,16 @@ Abrir http://localhost:8000. É necessário usar um servidor para carregar o fic
 
 Usar dados fictícios. Este exercício não envia dados nem realiza pagamentos.
 
-## Entrega
+## Links
 
 Código: https://github.com/inesspereira03/PL-forms/tree/Part3
+
+Site: https://inesspereira03.github.io/PL-forms/
+
+- Parte 1: https://inesspereira03.github.io/PL-forms/Part1/
+- Parte 2: https://inesspereira03.github.io/PL-forms/Part2/
+- Parte 3: https://inesspereira03.github.io/PL-forms/Part3/
+
+Os branches Part1, Part2 e Part3 guardam as etapas do trabalho. O branch gh-pages reúne cópias dessas versões para as disponibilizar no mesmo site.
 
 Enunciado original em ENUNCIADO.md. Template: https://github.com/SIR2627/PL-forms
