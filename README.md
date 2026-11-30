@@ -2,11 +2,13 @@
 
 Atividade de formulários de Sistemas de Informação em Rede.
 
+Inês Pereira — n.º 33201.
+
 ## Partes
 
-- Part1: formulário HTML e carregamento dos países.
-- Part2: estilos CSS com base no exemplo do professor.
-- Part3: validação em JavaScript e mensagens de erro.
+- Part1: criação do formulário HTML com dados pessoais, morada, pagamento e termos. A lista de países é carregada do ficheiro `loc.json`.
+- Part2: aplicação de CSS com base no exemplo do professor, com adaptação ao telemóvel e destaque dos campos selecionados.
+- Part3: validação dos campos obrigatórios, email, código postal, cartão, validade e termos. As mensagens de erro aparecem junto dos campos.
 
 O formulário tem os campos indicados nas instruções escritas. O tratamento é opcional. O código postal tem o formato 1234-567 e o número do cartão aceita 13 a 19 algarismos.
 
@@ -26,6 +28,6 @@ Usar dados fictícios. Este exercício não envia dados nem realiza pagamentos.
 
 Código: https://github.com/inesspereira03/PL-forms/tree/Part3
 
-A publicação no GitHub Pages e a entrega no Moodle ainda não foram feitas.
+GitHub Pages ainda não publicado.
 
 Enunciado original em ENUNCIADO.md. Template: https://github.com/SIR2627/PL-forms
