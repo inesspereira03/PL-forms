@@ -28,6 +28,4 @@ Usar dados fictícios. Este exercício não envia dados nem realiza pagamentos.
 
 Código: https://github.com/inesspereira03/PL-forms/tree/Part3
 
-GitHub Pages ainda não publicado.
-
 Enunciado original em ENUNCIADO.md. Template: https://github.com/SIR2627/PL-forms
